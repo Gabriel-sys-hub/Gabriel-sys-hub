@@ -1,84 +1,71 @@
-<div align="center">
-
 # Olá, eu sou o Gabriel! 👋
-### Front-end Developer | React · Next.js · TypeScript · Flutter
+
+### Full Stack Developer | React · Next.js · Node.js · TypeScript | IA aplicada
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrielpfernandes/)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25d366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5577998368927)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrielfernandessilva.ba@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://gabriel-sys-hub.github.io/MyPortifolio/)
-
-![Profile views](https://komarev.com/ghpvc/?username=Gabriel-sys-hub&color=blueviolet&style=flat-square)
-
-</div>
 
 ---
 
-## 🧑‍💻 Sobre mim / About me
+## 🧑‍💻 Sobre mim
 
-- 🚀 **Front-end Developer** apaixonado por construir interfaces modernas e performáticas
-- 🎓 Formado em **Análise e Desenvolvimento de Sistemas**
-- 🌱 Sempre aprendendo — atualmente focado em **Next.js**, **NestJS** e **Kotlin**
+- 🚀 Desenvolvedor full stack pleno, com experiência em produtos web e mobile, do banco à interface
+- 🤖 Construí um **RAG com chatbot** que indexava a documentação de todos os projetos de uma empresa e respondia as dúvidas do time
+- ⚙️ Criei skills e agents de IA para **code review, redução de consumo de tokens, automação com GitHub e segurança**
+- 🎓 Tecnólogo em Análise e Desenvolvimento de Sistemas
+- 🌱 Explorando Kotlin e aprofundando NestJS e arquitetura de agents
 - 🎮 ⚽ Nas horas vagas: games, futebol e novos desafios em código
-
-<br/>
-
-- 🚀 **Front-end Developer** passionate about building modern, high-performance interfaces
-- 🎓 Degree in **Systems Analysis and Development**
-- 🌱 Always learning — currently focused on **Next.js**, **NestJS** and **Kotlin**
-- 🎮 ⚽ Off the clock: games, soccer, and new coding challenges
 
 ---
 
 ## 🛠️ Tech Stack
 
 ### 🌐 Front-end
-![HTML5](https://img.shields.io/badge/HTML5-333333?style=flat&logo=html5)&nbsp;
-![CSS3](https://img.shields.io/badge/CSS3-333333?style=flat&logo=css3&logoColor=1572B6)&nbsp;
-![JavaScript](https://img.shields.io/badge/JavaScript-333333?style=flat&logo=javascript)&nbsp;
-![TypeScript](https://img.shields.io/badge/TypeScript-333333?style=flat&logo=typescript)&nbsp;
-![React](https://img.shields.io/badge/React-333333?style=flat&logo=react)&nbsp;
-![Next.js](https://img.shields.io/badge/Next.js-333333?style=flat&logo=next.js)&nbsp;
-![Redux](https://img.shields.io/badge/Redux-333333?style=flat&logo=redux)&nbsp;
-![SASS](https://img.shields.io/badge/SASS-333333?style=flat&logo=sass)&nbsp;
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-333333?style=flat&logo=tailwindcss)&nbsp;
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat&logo=redux&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 
-### ⚙️ Back-end & Banco de dados
-![Node.js](https://img.shields.io/badge/Node.js-333333?style=flat&logo=node.js)&nbsp;
-![NestJS](https://img.shields.io/badge/NestJS-333333?style=flat&logo=nestjs&logoColor=E0234E)&nbsp;
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-333333?style=flat&logo=postgresql)&nbsp;
-![MySQL](https://img.shields.io/badge/MySQL-333333?style=flat&logo=mysql)&nbsp;
-![MongoDB](https://img.shields.io/badge/MongoDB-333333?style=flat&logo=mongodb)&nbsp;
-![Firebase](https://img.shields.io/badge/Firebase-333333?style=flat&logo=firebase)&nbsp;
+### ⚙️ Back-end e Dados
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+
+### 🤖 IA e Automação
+![LLMs](https://img.shields.io/badge/LLMs-412991?style=flat&logo=openai&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-1F6FEB?style=flat)
+![Agents](https://img.shields.io/badge/Agents-FF6F00?style=flat)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-44CC11?style=flat)
 
 ### 📱 Mobile
-![Flutter](https://img.shields.io/badge/Flutter-333333?style=flat&logo=flutter)&nbsp;
-![Dart](https://img.shields.io/badge/Dart-333333?style=flat&logo=dart)&nbsp;
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
 
-### 🔧 Ferramentas / Tools
-![Git](https://img.shields.io/badge/Git-333333?style=flat&logo=git)&nbsp;
-![GitHub](https://img.shields.io/badge/GitHub-333333?style=flat&logo=github)&nbsp;
-![VS Code](https://img.shields.io/badge/VS%20Code-333333?style=flat&logo=visual-studio-code&logoColor=007ACC)&nbsp;
-![Docker](https://img.shields.io/badge/Docker-333333?style=flat&logo=docker)&nbsp;
+### 🔧 Ferramentas
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 
-### 📚 Estudando / Studying
-![Kotlin](https://img.shields.io/badge/Kotlin-333333?style=flat&logo=kotlin)&nbsp;
+---
+
+## 📌 Projetos em destaque
+
+- **rag-docs-chatbot**: chatbot que responde perguntas sobre documentação técnica usando RAG. Veja o repositório fixado.
+- **MyPortifolio**: portfólio pessoal com meus projetos.
 
 ---
 
 ## 📊 GitHub Stats
 
-<div align="center">
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=Gabriel-sys-hub&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabriel-sys-hub&layout=compact&langs_count=7&theme=tokyonight"/>
-
-</div>
+![Stats](https://github-readme-stats.vercel.app/api?username=Gabriel-sys-hub&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Gabriel-sys-hub&layout=compact&langs_count=7&theme=tokyonight)
 
 ---
 
-<div align="center">
-
 *"Always improving myself."* 💭
-
-</div>
