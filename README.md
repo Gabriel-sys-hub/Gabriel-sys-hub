@@ -1,6 +1,6 @@
 # Olá, eu sou o Gabriel! 👋
 
-### Full Stack Developer | React · Next.js · Node.js · TypeScript | IA aplicada
+### Full Stack Developer | React · Next.js · Node.js · TypeScript · Python | IA aplicada
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrielpfernandes/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://gabriel-sys-hub.github.io/MyPortifolio/)
@@ -13,7 +13,7 @@
 - 🤖 Construí um **RAG com chatbot** que indexava a documentação de todos os projetos de uma empresa e respondia as dúvidas do time
 - ⚙️ Criei skills e agents de IA para **code review, redução de consumo de tokens, automação com GitHub e segurança**
 - 🎓 Tecnólogo em Análise e Desenvolvimento de Sistemas
-- 🌱 Explorando Kotlin e aprofundando NestJS e arquitetura de agents
+- 🌱 Aprofundando Python, LangChain e arquitetura de agents — e explorando Kotlin e NestJS
 - 🎮 ⚽ Nas horas vagas: games, futebol e novos desafios em código
 
 ---
@@ -29,6 +29,7 @@
 ![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 
 ### ⚙️ Back-end e Dados
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
@@ -39,6 +40,9 @@
 ### 🤖 IA e Automação
 ![LLMs](https://img.shields.io/badge/LLMs-412991?style=flat&logo=openai&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-1F6FEB?style=flat)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat&logo=postgresql&logoColor=white)
 ![Agents](https://img.shields.io/badge/Agents-FF6F00?style=flat)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-44CC11?style=flat)
@@ -56,6 +60,7 @@
 
 ## 📌 Projetos em destaque
 
+- **[rag-python](https://github.com/Gabriel-sys-hub/rag-python)**: RAG em Python — indexa documentos com embeddings (Ollama), busca vetorial no Postgres/pgvector e responde perguntas citando as fontes. Mesmo projeto também em TypeScript.
 - **rag-docs-chatbot**: chatbot que responde perguntas sobre documentação técnica usando RAG. Veja o repositório fixado.
 - **MyPortifolio**: portfólio pessoal com meus projetos.
 
